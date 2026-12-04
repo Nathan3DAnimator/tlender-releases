@@ -38,6 +38,26 @@ recibes antes las versiones de prueba (terminan en `_b`). Todo lo que cambió en
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) y en el propio programa (*Ayuda > Notas
 de la versión*).
 
+### En la beta 0.52_b (canal Beta, Windows)
+- **Rigs rápidas otra vez**: las mallas importadas con normales personalizadas vacías se recalculaban en el procesador
+  en cada pose; vuelven a deformarse en la tarjeta gráfica (en un personaje con 161 mallas, de unos 130 ms a 9 ms por
+  pose, sin contar el dibujo de la pantalla).
+
+### En la beta 0.51_b y en Mobile 0.32_b (canal Beta)
+- **Grease Pencil**: dibujar y animar en 2D en la escena, con capas, onion skin, fotogramas clave, cubo de relleno,
+  formas, Modo Edición de los trazos, borrador por caja, interpolación y el dibujo en el render (F12). Pestaña
+  **2D Animation** junto a Animation (**Crear proyecto 2D** en la escena actual) y **Animación 2D** en la pantalla de
+  inicio. En el celular, las herramientas están en la barra táctil.
+- **MCP para IA** (PC): la IA modela, hace rig y anima, edita materiales y el World y renderiza desde la cámara, en un
+  fotograma o en una región para revisar su propio trabajo. Nuevos **grupos de nodos** de shader (todavía sin editor
+  visual) y la salida **Pointiness** del nodo Geometría.
+- **Correcciones**: el crash al reconstruir la vista Renderizada, deshacer seguro con límite de memoria, menos tirones
+  en Ray Tracing al importar y borrar el mismo modelo, registro de bloqueos solo en tu computadora.
+- **Privacidad**: el paquete no lleva el archivo de símbolos (.pdb) ni rutas de carpetas de la computadora en que se
+  generó. El mocap busca RGB MoCap en todos los discos; si no lo encuentra, indica la carpeta en Preferencias > IA.
+- **Atención**: los archivos guardados en esta versión (formato 108) no abren en versiones anteriores; los antiguos sí.
+- Todavía sin efecto en el render: los nodos AO, Bevel y Wireframe.
+
 ### En la beta 0.50_b y en Mobile 0.31_b (canal Beta)
 - **Para quien empieza**: tutorial Primeros pasos, imágenes en el manual, dos proyectos de ejemplo y un resumen antes
   de renderizar la animación.
@@ -76,7 +96,7 @@ de la versión*).
 - **Cadenas de física que no saltan al chocar**: un cable en Heavy Chain apoyado en el cuerpo ya no rebota ni gira sin
   motivo; en un personaje de prueba, los eslabones que giraban más de 60° en un cuadro pasaron de 420 a 0, con el mismo costo.
 - **Pelaje que sigue las manos** en mallas con Subdivision antes del Armature.
-- **Exportar a Real Engine**: las piezas emparentadas a huesos salen unidas a ellos.
+- **Exportar a Rivora Engine**: las piezas emparentadas a huesos salen unidas a ellos.
 
 ### Novedades de la 0.45 y de Mobile 0.27
 
@@ -235,7 +255,7 @@ de la versión*).
   por Wi-Fi con un código QR) o varias cámaras y un dron a la vez, sincronizados y calibrados solos.
 - **En cualquier personaje**: el esqueleto listo "Mocap Tlender" o el rig de su personaje (Mixamo, Unreal, CC, auto-rig,
   Rigify); la cara en shape keys, huesos reales, rigs mixtos o rigs con controles.
-- **Exportar al Real Engine (.tlend)** con las mallas evaluadas y los nodos horneados en imágenes.
+- **Exportar al Rivora Engine (.tlend)** con las mallas evaluadas y los nodos horneados en imágenes.
 - Selección por caja como en Blender (cualquier parte visible del objeto), texturas que se actualizan solas cuando el
   archivo cambia y apertura más rápida (~7 s -> 2,4 s).
 
@@ -290,7 +310,7 @@ El objetivo es el mismo resultado que da Blender, con el mismo archivo:
 - **Modo Maya**: atajos, iconos, Hotbox y Attribute Editor para quien viene de Maya.
 - **Denoise temporal en la animación**, también en el path tracer: el ruido que queda no parpadea de un cuadro a otro.
 - **Busca archivos que faltan por su contenido**: la textura renombrada o la carpeta del proyecto movida a otro disco.
-- **Exporta a Real Engine**, el motor de juegos del mismo autor.
+- **Exporta a Rivora Engine**, el motor de juegos del mismo autor.
 - **Tlender Mobile**: el mismo programa en móviles y tabletas Android, con interfaz para tacto y lápiz.
 
 ## Reportar un problema

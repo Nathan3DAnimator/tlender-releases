@@ -37,6 +37,26 @@ fecha o programa. Marcando *Usar a versão Beta do Tlender* nas Preferências vo
 terminam em `_b`). Tudo o que mudou em cada versão está nas [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases)
 e no próprio programa (*Ajuda > Notas da versão*).
 
+### Na beta 0.52_b (canal Beta, Windows)
+- **Rig rápida de novo**: malhas importadas com normais personalizadas vazias eram recalculadas no processador a cada
+  pose; voltaram a deformar na placa de vídeo (num personagem com 161 malhas, cerca de 130 ms para 9 ms por pose, sem
+  contar o desenho da tela).
+
+### Na beta 0.51_b e no Mobile 0.32_b (canal Beta)
+- **Grease Pencil**: desenhar e animar em 2D na cena, com camadas, onion skin, quadros-chave, balde de preenchimento,
+  formas, Modo Edição dos traços, borracha em caixa, interpolação e o desenho no render (F12). Aba **2D Animation** ao
+  lado de Animation (**Criar projeto 2D** na cena atual) e **Animação 2D** na tela de abertura. No celular, as
+  ferramentas ficam na barra de toque.
+- **MCP para IA** (PC): a IA modela, faz rig e anima, edita materiais e o World e renderiza pela câmera, num quadro ou
+  numa região para conferir o próprio trabalho. Novos **grupos de nós** de shader (ainda sem editor visual) e a saída
+  **Pointiness** do nó Geometria.
+- **Correções**: o crash ao reconstruir a vista Renderizada, desfazer seguro com limite de memória, menos travadas no
+  Ray Tracing ao importar e apagar o mesmo modelo, registro de travamentos só no seu computador.
+- **Privacidade**: o pacote não leva o arquivo de símbolos (.pdb) nem caminhos de pastas do computador em que foi
+  gerado. O mocap procura o RGB MoCap em todos os discos; se não achar, informe a pasta em Preferências > IA.
+- **Atenção**: os arquivos salvos nesta versão (formato 108) não abrem em versões anteriores; os antigos abrem.
+- Ainda sem efeito no render: os nós AO, Bevel e Wireframe.
+
 ### Na beta 0.50_b e no Mobile 0.31_b (canal Beta)
 - **Para quem está começando**: tutorial Primeiros passos, imagens no manual, dois projetos de exemplo e um resumo
   antes de renderizar a animação.
@@ -74,7 +94,7 @@ e no próprio programa (*Ajuda > Notas da versão*).
 - **Correntes de física que não pulam ao colidir**: um fio em Heavy Chain encostado no corpo não quica nem gira mais à
   toa; num personagem de teste, os elos que viravam mais de 60° num quadro foram de 420 para 0, com o mesmo custo.
 - **Fur que segue as mãos** em malhas com Subdivision antes do Armature.
-- **Exportar para a Real Engine**: peças presas a ossos saem presas a eles.
+- **Exportar para a Rivora Engine**: peças presas a ossos saem presas a eles.
 
 ### Novidades da 0.45 e do Mobile 0.27
 
@@ -231,7 +251,7 @@ e no próprio programa (*Ajuda > Notas da versão*).
   QR code) ou várias câmeras e um drone ao mesmo tempo, sincronizados e calibrados sozinhos.
 - **Em qualquer personagem**: o esqueleto pronto "Mocap Tlender" ou o rig do seu personagem (Mixamo, Unreal, CC,
   auto-rig, Rigify); o rosto em shape keys, ossos reais, rigs mistos ou rigs com controles.
-- **Exportar para a Real Engine (.tlend)** com as malhas avaliadas e os nós assados em imagens.
+- **Exportar para a Rivora Engine (.tlend)** com as malhas avaliadas e os nós assados em imagens.
 - Seleção por caixa como no Blender (qualquer parte visível do objeto), texturas que se atualizam sozinhas quando o
   arquivo muda e abertura mais rápida (~7 s -> 2,4 s).
 
@@ -285,7 +305,7 @@ A meta é o mesmo resultado que o Blender dá, com o mesmo arquivo:
 - **Modo Maya**: atalhos, ícones, Hotbox e Attribute Editor para quem vem do Maya.
 - **Denoise temporal na animação** também no path tracer: o ruído que sobra não pisca de um quadro para o outro.
 - **Procura arquivos faltando pelo conteúdo**: acha a textura renomeada ou a pasta do projeto movida para outro disco.
-- **Exporta para a Real Engine**, a game engine do mesmo autor.
+- **Exporta para a Rivora Engine**, a game engine do mesmo autor.
 - **Tlender Mobile**: o mesmo programa em celulares e tablets Android, com interface para toque e caneta.
 
 ## Reportar um problema

@@ -38,6 +38,26 @@ and get test versions first (they end in `_b`). Everything that changed in each 
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) and in the program itself (*Help >
 Release Notes*).
 
+### In beta 0.52_b (Beta channel, Windows)
+- **Fast rigs again**: imported meshes with empty custom normals were rebuilt on the processor at every pose; they
+  deform on the graphics card again (on a character with 161 meshes, about 130 ms down to 9 ms per pose, not counting
+  the screen drawing).
+
+### In beta 0.51_b and Mobile 0.32_b (Beta channel)
+- **Grease Pencil**: draw and animate in 2D in the scene, with layers, onion skin, keyframes, fill bucket, shapes,
+  stroke Edit Mode, box eraser, interpolation and the drawing in the render (F12). A **2D Animation** tab next to
+  Animation (**Create 2D Project** in the current scene) and **2D Animation** on the splash screen. On the phone, the
+  tools are in the touch bar.
+- **MCP for AI** (PC): the AI models, rigs and animates, edits materials and the World, and renders from the camera, at
+  a frame or in a region to check its own work. New shader **node groups** (no visual editor yet) and the Geometry
+  node's **Pointiness** output.
+- **Fixes**: the crash when rebuilding the Rendered view, safe undo with a memory limit, fewer Ray Tracing stalls when
+  importing and deleting the same model, freeze logs kept only on your computer.
+- **Privacy**: the package no longer carries the symbols file (.pdb) or folder paths from the computer that built it.
+  Mocap looks for RGB MoCap on every drive; if it can't find it, set the folder in Preferences > AI.
+- **Heads up**: files saved in this version (format 108) don't open in earlier versions; old files open.
+- No effect on the render yet: the AO, Bevel and Wireframe nodes.
+
 ### In beta 0.50_b and Mobile 0.31_b (Beta channel)
 - **For beginners**: a First steps tutorial, pictures in the manual, two example projects and a summary before an
   animation render.
@@ -75,7 +95,7 @@ Release Notes*).
 - **Physics chains that don't jump when colliding**: a Heavy Chain wire lying on the body no longer bounces or whirls;
   on a test character the links turning more than 60° in a frame went from 420 to 0, at the same cost.
 - **Fur that follows the hands** on meshes with a Subdivision before the Armature.
-- **Export to Real Engine**: parts parented to bones come out attached to them.
+- **Export to Rivora Engine**: parts parented to bones come out attached to them.
 
 ### What's new in 0.45 and Mobile 0.27
 
@@ -232,7 +252,7 @@ Release Notes*).
   Wi-Fi with a QR code) or several cameras and a drone at once, synced and calibrated automatically.
 - **Onto any character**: the ready skeleton "Mocap Tlender" or your character's rig (Mixamo, Unreal, CC, auto-rig,
   Rigify); the face onto shape keys, real bones, mixed rigs or rigs with controls.
-- **Export to the Real Engine (.tlend)** with the evaluated meshes and the nodes baked into images.
+- **Export to the Rivora Engine (.tlend)** with the evaluated meshes and the nodes baked into images.
 - Box select like Blender's (any visible part of the object), textures that update by themselves when the file changes
   and faster startup (~7 s -> 2.4 s).
 
@@ -286,7 +306,7 @@ The goal is the same result Blender gives, from the same file:
 - **Maya mode**: shortcuts, icons, Hotbox and Attribute Editor for people coming from Maya.
 - **Temporal denoise in animations**, path tracer too: the noise left doesn't blink from frame to frame.
 - **Finds missing files by their content**: the renamed texture or the project folder moved to another drive.
-- **Exports to Real Engine**, the game engine by the same author.
+- **Exports to Rivora Engine**, the game engine by the same author.
 - **Tlender Mobile**: the same program on Android phones and tablets, with an interface for touch and pen.
 
 ## Reporting a problem
