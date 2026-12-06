@@ -6,8 +6,8 @@
 ser rápido. Ele usa os mesmos atalhos, menus e conceitos do Blender, então quem já usa o Blender se sente em casa, e abre
 e salva arquivos `.blend`.
 
-**Versão atual: 0.48** (25/11/2026) · Windows 10/11 64 bits · Português, English, Español ·
-[Tlender Mobile para Android](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
+**Versão atual: 0.52** (06/12/2026) · Windows 10/11 64 bits · Português, English, Español ·
+[Tlender Mobile para Android (0.32)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## O que você está baixando
 
@@ -37,37 +37,39 @@ fecha o programa. Marcando *Usar a versão Beta do Tlender* nas Preferências vo
 terminam em `_b`). Tudo o que mudou em cada versão está nas [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases)
 e no próprio programa (*Ajuda > Notas da versão*).
 
-### Na beta 0.52_b (canal Beta, Windows)
+### Novidades da 0.52 e do Mobile 0.32
+Reúne tudo o que passou pelas betas 0.49_b a 0.52_b e o que veio depois.
 - **Rig rápida de novo**: malhas importadas com normais personalizadas vazias eram recalculadas no processador a cada
   pose; voltaram a deformar na placa de vídeo (num personagem com 161 malhas, cerca de 130 ms para 9 ms por pose, sem
   contar o desenho da tela).
-
-### Na beta 0.51_b e no Mobile 0.32_b (canal Beta)
 - **Grease Pencil**: desenhar e animar em 2D na cena, com camadas, onion skin, quadros-chave, balde de preenchimento,
-  formas, Modo Edição dos traços, borracha em caixa, interpolação e o desenho no render (F12). Aba **2D Animation** ao
-  lado de Animation (**Criar projeto 2D** na cena atual) e **Animação 2D** na tela de abertura. No celular, as
-  ferramentas ficam na barra de toque.
-- **MCP para IA** (PC): a IA modela, faz rig e anima, edita materiais e o World e renderiza pela câmera, num quadro ou
-  numa região para conferir o próprio trabalho. Novos **grupos de nós** de shader (ainda sem editor visual) e a saída
-  **Pointiness** do nó Geometria.
-- **Correções**: o crash ao reconstruir a vista Renderizada, desfazer seguro com limite de memória, menos travadas no
-  Ray Tracing ao importar e apagar o mesmo modelo, registro de travamentos só no seu computador.
-- **Privacidade**: o pacote não leva o arquivo de símbolos (.pdb) nem caminhos de pastas do computador em que foi
-  gerado. O mocap procura o RGB MoCap em todos os discos; se não achar, informe a pasta em Preferências > IA.
+  formas, Modo Edição dos traços, interpolação e o desenho no render (F12). Aba **2D Animation** e **Animação 2D** na
+  tela de abertura; no celular, as ferramentas ficam na barra de toque.
+- **Vídeo**: balanço de cor, curvas e LUT `.cube` por strip, waveform, vetorscópio e histograma, retiming, slip, ripple,
+  roll, proxy em disco e strip de cena.
+- **Escultura**: deslocamento vetorial (VDM), Inserir malha e pincel Tubo; em malhas enormes o Tlender estima a
+  memória e **recusa com aviso** em vez de travar, e a entrada na escultura ficou mais rápida (10 milhões de triângulos
+  escaneados: 6,3 s para 2,2 s).
+- **Mais modificadores**: Smooth, Cast, Laplacian Smooth, Warp, Wireframe, Build, UV Project, UV Warp, Vertex Weight
+  (Edit, Mix, Proximity), Normal Edit e Data Transfer, medidos contra o Blender 5.3.
+- **Pesos e animação**: máscara pintável nas camadas de peso, corretivas por pose com posição e escala (e espelho), e
+  física animável por keyframes.
+- **Materiais**: pele (subsurface) no Tempo real e na Prévia, tangentes MikkTSpace, vidro rugoso sem perda de energia
+  (fica mais claro, como no Cycles), sheen Microfiber, película fina no metal, Parede fina e Shader to RGB.
+- **Texturização**: decalques e traços por caminho editáveis, várias camadas selecionadas, curvas e gradiente, clonar e
+  oclusão no 2D, curvatura por raios, salvar como material e procedurais e bake na GPU.
+- **Troca de arquivos**: normais, cores de vértice, segundo UV e várias actions em FBX e glTF, texturas geradas
+  exportadas como imagens, UDIM em OBJ, glTF e FBX, PLY com cores e PSD.
+- **Para quem está começando**: tutorial Primeiros passos, projetos de exemplo, resumo antes de renderizar a animação e
+  rotoscopia guiada (aba Recortar, pins em ~0,1 s, exportação em PNG 16 bits sem travar a tela).
+- **Scripts, extensões e IA** (PC): extensões em Python (chegam desligadas; uma extensão ligada não tem isolamento e tem
+  o mesmo acesso ao computador que você), `--python`, modelagem por script e MCP e uma IA que modela, faz rig, anima e
+  renderiza para conferir o próprio trabalho. Grupos de nós de shader (ainda sem editor visual) e a saída Pointiness.
+- **Correções**: o crash ao reconstruir a vista Renderizada, desfazer seguro com limite de memória, alfa do editor de
+  vídeo, Elastic, Explodir, Ctrl+J com shape keys, e o pacote sem o arquivo de símbolos (.pdb) nem caminhos de pastas
+  do computador em que foi gerado.
 - **Atenção**: os arquivos salvos nesta versão (formato 108) não abrem em versões anteriores; os antigos abrem.
 - Ainda sem efeito no render: os nós AO, Bevel e Wireframe.
-
-### Na beta 0.50_b e no Mobile 0.31_b (canal Beta)
-- **Para quem está começando**: tutorial Primeiros passos, imagens no manual, dois projetos de exemplo e um resumo
-  antes de renderizar a animação.
-- **Extensões em Python** (PC): chegam desligadas. Uma extensão ligada não tem isolamento: ela tem o mesmo acesso ao
-  computador que você. Ligue só o que vem de quem você confia.
-- **Scripts e MCP**: ossos, pesos e pose.
-- **Correções** na troca de arquivos por Alembic, glTF e materiais, e num erro de uso da Vulkan com o DLSS.
-
-### Na beta 0.49_b (canal Beta)
-- **Rotoscopia guiada e mais rápida**: aba Recortar com cinco passos, pins que respondem em ~0,1 s, prévia do vídeo
-  numa thread com Cancelar, qualidade Rápida/Boa/Máxima e exportação em PNG 16 bits sem travar a tela.
 
 ### Novidades da 0.48 e do Mobile 0.29
 
@@ -306,6 +308,8 @@ A meta é o mesmo resultado que o Blender dá, com o mesmo arquivo:
 - **Denoise temporal na animação** também no path tracer: o ruído que sobra não pisca de um quadro para o outro.
 - **Procura arquivos faltando pelo conteúdo**: acha a textura renomeada ou a pasta do projeto movida para outro disco.
 - **Exporta para a Rivora Engine**, a game engine do mesmo autor.
+- **Uma IA que trabalha na cena (MCP)**: modela, faz rig, anima, edita materiais e renderiza pela câmera para conferir o
+  próprio trabalho; só age quando você a conecta (Preferências > IA).
 - **Tlender Mobile**: o mesmo programa em celulares e tablets Android, com interface para toque e caneta.
 
 ## Reportar um problema

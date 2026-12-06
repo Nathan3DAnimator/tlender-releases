@@ -6,8 +6,8 @@
 Vulkan to be fast. It uses the same shortcuts, menus and concepts as Blender, so Blender users feel at home, and it
 opens and saves `.blend` files.
 
-**Current version: 0.48** (2026-11-25) · Windows 10/11 64-bit · English, Português, Español ·
-[Tlender Mobile for Android](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
+**Current version: 0.52** (2026-12-06) · Windows 10/11 64-bit · English, Português, Español ·
+[Tlender Mobile for Android (0.32)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## What you are downloading
 
@@ -38,37 +38,39 @@ and get test versions first (they end in `_b`). Everything that changed in each 
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) and in the program itself (*Help >
 Release Notes*).
 
-### In beta 0.52_b (Beta channel, Windows)
+### What's new in 0.52 and Mobile 0.32
+Gathers everything that went through betas 0.49_b to 0.52_b and what came after.
 - **Fast rigs again**: imported meshes with empty custom normals were rebuilt on the processor at every pose; they
   deform on the graphics card again (on a character with 161 meshes, about 130 ms down to 9 ms per pose, not counting
   the screen drawing).
-
-### In beta 0.51_b and Mobile 0.32_b (Beta channel)
 - **Grease Pencil**: draw and animate in 2D in the scene, with layers, onion skin, keyframes, fill bucket, shapes,
-  stroke Edit Mode, box eraser, interpolation and the drawing in the render (F12). A **2D Animation** tab next to
-  Animation (**Create 2D Project** in the current scene) and **2D Animation** on the splash screen. On the phone, the
-  tools are in the touch bar.
-- **MCP for AI** (PC): the AI models, rigs and animates, edits materials and the World, and renders from the camera, at
-  a frame or in a region to check its own work. New shader **node groups** (no visual editor yet) and the Geometry
-  node's **Pointiness** output.
-- **Fixes**: the crash when rebuilding the Rendered view, safe undo with a memory limit, fewer Ray Tracing stalls when
-  importing and deleting the same model, freeze logs kept only on your computer.
-- **Privacy**: the package no longer carries the symbols file (.pdb) or folder paths from the computer that built it.
-  Mocap looks for RGB MoCap on every drive; if it can't find it, set the folder in Preferences > AI.
+  stroke Edit Mode, interpolation and the drawing in the render (F12). A **2D Animation** tab and **2D Animation** on
+  the splash screen; on the phone, the tools are in the touch bar.
+- **Video**: color balance, curves and `.cube` LUT per strip, waveform, vectorscope and histogram, retiming, slip,
+  ripple, roll, disk proxy and scene strip.
+- **Sculpting**: vector displacement (VDM), Insert Mesh and the Tube brush; on huge meshes Tlender estimates the memory
+  and **refuses with a warning** instead of freezing, and entering sculpt mode is faster (10 million scanned
+  triangles: 6.3 s down to 2.2 s).
+- **More modifiers**: Smooth, Cast, Laplacian Smooth, Warp, Wireframe, Build, UV Project, UV Warp, Vertex Weight (Edit,
+  Mix, Proximity), Normal Edit and Data Transfer, measured against Blender 5.3.
+- **Weights and animation**: a paintable mask on weight layers, per-pose correctives with position and scale (and
+  mirroring), and physics animatable with keyframes.
+- **Materials**: skin (subsurface) in Real-time and in the Preview, MikkTSpace tangents, rough glass without energy loss
+  (brighter, as in Cycles), Microfiber sheen, thin film on metal, Thin Wall and Shader to RGB.
+- **Texturing**: editable decals and path strokes, several layers selected, curves and gradients, clone and occlusion
+  in 2D, curvature by rays, save as material, and procedurals and baking on the GPU.
+- **File exchange**: normals, vertex colors, second UV and several actions in FBX and glTF, generated textures exported
+  as images, UDIM in OBJ, glTF and FBX, PLY with colors and PSD.
+- **For beginners**: a First steps tutorial, example projects, a summary before an animation render and guided
+  rotoscoping (Clip tab, pins in ~0.1 s, 16-bit PNG export without freezing the screen).
+- **Scripts, extensions and AI** (PC): Python extensions (installed turned off; a turned-on extension is not sandboxed
+  and has the same access to the computer as you do), `--python`, modeling by script and MCP, and an AI that models,
+  rigs, animates and renders to check its own work. Shader node groups (no visual editor yet) and the Pointiness output.
+- **Fixes**: the crash when rebuilding the Rendered view, safe undo with a memory limit, video editor alpha, Elastic,
+  Explode, Ctrl+J with shape keys, and the package without the symbols file (.pdb) or folder paths from the computer
+  that built it.
 - **Heads up**: files saved in this version (format 108) don't open in earlier versions; old files open.
 - No effect on the render yet: the AO, Bevel and Wireframe nodes.
-
-### In beta 0.50_b and Mobile 0.31_b (Beta channel)
-- **For beginners**: a First steps tutorial, pictures in the manual, two example projects and a summary before an
-  animation render.
-- **Python extensions** (PC): installed turned off. An extension you turn on is not sandboxed: it has the same access
-  to the computer as you do. Only turn on what comes from someone you trust.
-- **Scripts and MCP**: bones, weights and posing.
-- **Fixes** exchanging files through Alembic, glTF and materials, and a Vulkan usage error with DLSS.
-
-### In beta 0.49_b (Beta channel)
-- **Guided, faster rotoscoping**: a Clip tab with five steps, pins that respond in ~0.1 s, a video preview on a
-  thread with Cancel, Fast/Good/Max quality and 16-bit PNG export without freezing the screen.
 
 ### What's new in 0.48 and Mobile 0.29
 
@@ -307,6 +309,8 @@ The goal is the same result Blender gives, from the same file:
 - **Temporal denoise in animations**, path tracer too: the noise left doesn't blink from frame to frame.
 - **Finds missing files by their content**: the renamed texture or the project folder moved to another drive.
 - **Exports to Rivora Engine**, the game engine by the same author.
+- **An AI that works in the scene (MCP)**: it models, rigs, animates, edits materials and renders through the camera to
+  check its own work; it only acts when you connect it (Preferences > AI).
 - **Tlender Mobile**: the same program on Android phones and tablets, with an interface for touch and pen.
 
 ## Reporting a problem
