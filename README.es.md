@@ -6,7 +6,7 @@
 para ser rápido. Usa los mismos atajos, menús y conceptos que Blender, así que quien ya usa Blender se siente en casa, y
 abre y guarda archivos `.blend`.
 
-**Versión actual: 0.52** (06/12/2026) · Windows 10/11 64 bits · Español, English, Português ·
+**Versión actual: 0.55** (10/12/2026) · Windows 10/11 64 bits · Español, English, Português ·
 [Tlender Mobile para Android (0.32)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## Qué estás descargando
@@ -37,6 +37,9 @@ cuando cierras el programa. Marcando *Usar la versión Beta de Tlender* en las P
 recibes antes las versiones de prueba (terminan en `_b`). Todo lo que cambió en cada versión está en las
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) y en el propio programa (*Ayuda > Notas
 de la versión*).
+
+### Novedades de la 0.55 y de Mobile 0.34
+Pipeline de estudio (publicar shot, cola de render, revisión, EDL, capas USD y MaterialX), editor de Comparación, Importar y Exportar especial con Maya y Cinema 4D, cáusticas, guía de caminos, espectral y Ptex, nuevas simulaciones (fuego y líquido dispersos, varillas, cuerpo blando, destrucción) y bibliotecas de rostro y de rig. Aún sin comprobar: archivos .ma/.mb/.c4d en Maya y Cinema 4D reales, y el APK de Mobile en un teléfono. Notas completas en la app.
 
 ### Novedades de la 0.52 y de Mobile 0.32
 Reúne todo lo que pasó por las betas 0.49_b a 0.52_b y lo que vino después.
