@@ -7,7 +7,7 @@ Vulkan to be fast. It uses the same shortcuts, menus and concepts as Blender, so
 opens and saves `.blend` files.
 
 **Current version: 0.55** (2026-12-10) · Windows 10/11 64-bit · English, Português, Español ·
-[Tlender Mobile for Android (0.32)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
+[Tlender Mobile for Android (0.36)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## What you are downloading
 
@@ -37,6 +37,10 @@ installed when you close the program. Tick *Use Tlender Beta Version* in the Pre
 and get test versions first (they end in `_b`). Everything that changed in each version is in the
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) and in the program itself (*Help >
 Release Notes*).
+
+
+### What's new in 0.57 and Mobile 0.36
+Crowd skinning on the graphics card, fluorescence, caustics, path guiding and spectral on the GPU, rod ropes with self-collision and wind, OCIO per node, and two fixes (the floating Reference Compare window and the Import/Export menus). Version 0.56 came between: more of the studio pipeline limits. Not yet checked: GPU crowd skinning on screen, .ma/.mb/.c4d files in real Maya/Cinema 4D, and the Mobile APK on a phone. Full notes in the app.
 
 ### What's new in 0.55 and Mobile 0.34
 Studio pipeline (shot publishing, render queue, review, EDL, USD layers, MaterialX), Reference Compare editor, Import/Export special with Maya and Cinema 4D, caustics, path guiding, spectral and Ptex rendering, new simulations (sparse fire and liquid, rods, soft body, destruction) and face and rig libraries. Not yet checked: .ma/.mb/.c4d files in real Maya/Cinema 4D, and the Mobile APK on a phone. Full notes in the app.
