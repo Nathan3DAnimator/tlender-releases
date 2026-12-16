@@ -6,8 +6,8 @@
 Vulkan to be fast. It uses the same shortcuts, menus and concepts as Blender, so Blender users feel at home, and it
 opens and saves `.blend` files.
 
-**Current version: 0.55** (2026-12-10) · Windows 10/11 64-bit · English, Português, Español ·
-[Tlender Mobile for Android (0.36)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
+**Current version: 0.58** (2026-12-16) · Windows 10/11 64-bit · English, Português, Español ·
+[Tlender Mobile for Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## What you are downloading
 
@@ -38,6 +38,9 @@ and get test versions first (they end in `_b`). Everything that changed in each 
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) and in the program itself (*Help >
 Release Notes*).
 
+
+### What's new in 0.58 and Mobile 0.37
+Large scenes: renders no longer come out black when textures exceed what the graphics card can read, the 256-image limit is gone, less video and system memory, and command-line real time compiles much faster. Textures that do not fit are reduced for rendering only, with a warning. Fur and hair are still turned into triangles.
 
 ### What's new in 0.57 and Mobile 0.36
 Crowd skinning on the graphics card, fluorescence, caustics, path guiding and spectral on the GPU, rod ropes with self-collision and wind, OCIO per node, and two fixes (the floating Reference Compare window and the Import/Export menus). Version 0.56 came between: more of the studio pipeline limits. Not yet checked: GPU crowd skinning on screen, .ma/.mb/.c4d files in real Maya/Cinema 4D, and the Mobile APK on a phone. Full notes in the app.

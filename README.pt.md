@@ -6,8 +6,8 @@
 ser rápido. Ele usa os mesmos atalhos, menus e conceitos do Blender, então quem já usa o Blender se sente em casa, e abre
 e salva arquivos `.blend`.
 
-**Versão atual: 0.57** (10/12/2026) · Windows 10/11 64 bits · Português, English, Español ·
-[Tlender Mobile para Android (0.36)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
+**Versão atual: 0.58** (16/12/2026) · Windows 10/11 64 bits · Português, English, Español ·
+[Tlender Mobile para Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## O que você está baixando
 
@@ -37,6 +37,9 @@ fecha o programa. Marcando *Usar a versão Beta do Tlender* nas Preferências vo
 terminam em `_b`). Tudo o que mudou em cada versão está nas [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases)
 e no próprio programa (*Ajuda > Notas da versão*).
 
+
+### Novidades da 0.58 e do Mobile 0.37
+Cenas grandes: o render não sai mais preto quando as texturas passam do que a placa lê, o limite de 256 imagens acabou, menos memória de vídeo e do computador, e o Tempo real pela linha de comando compila bem mais rápido. Quando as texturas não cabem, são reduzidas só para renderizar, com aviso. Pelo e hair ainda viram triângulos.
 
 ### Novidades da 0.57 e do Mobile 0.36
 Pele da multidão na placa de vídeo, fluorescência, cáusticas, guia de caminhos e espectral na GPU, cordas por hastes com autocolisão e vento, OCIO por node e duas correções (a janela flutuante do Reference Compare e os menus de Importar/Exportar). A 0.56 veio no meio: mais limites do pipeline de estúdio. Ainda não conferido: a pele da multidão na GPU vista na tela, os arquivos .ma/.mb/.c4d no Maya/Cinema 4D reais e o APK do Mobile num celular. Notas completas no programa.
