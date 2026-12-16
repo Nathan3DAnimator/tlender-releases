@@ -38,6 +38,9 @@ terminam em `_b`). Tudo o que mudou em cada versão está nas [releases](https:/
 e no próprio programa (*Ajuda > Notas da versão*).
 
 
+### Em beta: 0.59_b
+**Exportar para a Unreal Engine** (*Arquivo > Exportar > Exportar para Unreal*): esqueleto só de deformação com animações e expressões, materiais assados, pelo como Groom e um pacote de cinemática com câmeras, luzes e um script que monta o Level Sequence (testado na Unreal 5.8; o modo Jogo ainda não tem LOD nem colisão). A render de cenas grandes também usa muito menos memória do computador. Só no canal Beta.
+
 ### Novidades da 0.58 e do Mobile 0.37
 Cenas grandes: o render não sai mais preto quando as texturas passam do que a placa lê, o limite de 256 imagens acabou, menos memória de vídeo e do computador, e o Tempo real pela linha de comando compila bem mais rápido. Quando as texturas não cabem, são reduzidas só para renderizar, com aviso. Pelo e hair ainda viram triângulos.
 

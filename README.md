@@ -39,6 +39,9 @@ and get test versions first (they end in `_b`). Everything that changed in each 
 Release Notes*).
 
 
+### In beta: 0.59_b
+**Export to Unreal Engine** (*File > Export > Export to Unreal*): deform-only skeleton with animations and shape keys, baked materials, fur as Groom, and a cinematic package with cameras, lights and a script that builds the Level Sequence (tested on Unreal 5.8; game mode has no LODs or collision yet). Rendering large scenes also uses much less system memory. Beta channel only.
+
 ### What's new in 0.58 and Mobile 0.37
 Large scenes: renders no longer come out black when textures exceed what the graphics card can read, the 256-image limit is gone, less video and system memory, and command-line real time compiles much faster. Textures that do not fit are reduced for rendering only, with a warning. Fur and hair are still turned into triangles.
 
