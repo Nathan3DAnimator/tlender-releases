@@ -6,7 +6,7 @@
 para ser rápido. Usa los mismos atajos, menús y conceptos que Blender, así que quien ya usa Blender se siente en casa, y
 abre y guarda archivos `.blend`.
 
-**Versión actual: 0.58** (16/12/2026) · Windows 10/11 64 bits · Español, English, Português ·
+**Versión actual: 0.59** (17/12/2026) · Windows 10/11 64 bits · Español, English, Português ·
 [Tlender Mobile para Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## Qué estás descargando
@@ -39,8 +39,8 @@ recibes antes las versiones de prueba (terminan en `_b`). Todo lo que cambió en
 de la versión*).
 
 
-### En beta: 0.59_b
-**Exportar a Unreal Engine** (*Archivo > Exportar > Exportar para Unreal*): esqueleto solo de deformación con animaciones y expresiones, materiales horneados, pelo como Groom y un paquete de cinemática con cámaras, luces y un script que arma el Level Sequence (probado en Unreal 5.8; el modo Juego aún no tiene LOD ni colisión). El render de escenas grandes también usa mucha menos memoria del ordenador. Solo en el canal Beta.
+### Novedades de la 0.59
+**Exportar a Unreal Engine** (*Archivo > Exportar > Exportar para Unreal*): esqueleto solo de deformación con animaciones y expresiones, materiales horneados, pelo como Groom, paquete de cinemática con cámaras y luces y un script que arma el Level Sequence, modo Juego (root motion, sockets, colisión, LODs), escala de 0,01 a 100, exportar solo la animación y el plugin **Tlender Importer** para Unreal 5.8. Renderizar escenas grandes también usa mucha menos memoria. El pelo todavía no queda idéntico al de Tlender.
 
 ### Novedades de la 0.58 y de Mobile 0.37
 Escenas grandes: el render ya no sale negro cuando las texturas superan lo que la tarjeta puede leer, desaparece el límite de 256 imágenes, menos memoria de video y del equipo, y el Tiempo real por línea de comandos compila mucho más rápido. Las texturas que no caben se reducen solo para renderizar, con aviso. El pelo y el hair todavía se convierten en triángulos.

@@ -6,7 +6,7 @@
 Vulkan to be fast. It uses the same shortcuts, menus and concepts as Blender, so Blender users feel at home, and it
 opens and saves `.blend` files.
 
-**Current version: 0.58** (2026-12-16) · Windows 10/11 64-bit · English, Português, Español ·
+**Current version: 0.59** (2026-12-17) · Windows 10/11 64-bit · English, Português, Español ·
 [Tlender Mobile for Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## What you are downloading
@@ -39,8 +39,8 @@ and get test versions first (they end in `_b`). Everything that changed in each 
 Release Notes*).
 
 
-### In beta: 0.59_b
-**Export to Unreal Engine** (*File > Export > Export to Unreal*): deform-only skeleton with animations and shape keys, baked materials, fur as Groom, and a cinematic package with cameras, lights and a script that builds the Level Sequence (tested on Unreal 5.8; game mode has no LODs or collision yet). Rendering large scenes also uses much less system memory. Beta channel only.
+### What's new in 0.59
+**Export to Unreal Engine** (*File > Export > Export to Unreal*): deform-only skeleton with animations and shape keys, baked materials, fur as Groom, a cinematic package with cameras and lights and a script that builds the Level Sequence, Game mode (root motion, sockets, collision, LODs), a scale from 0.01 to 100, animation-only export and the **Tlender Importer** plugin for Unreal 5.8. Rendering large scenes also uses much less system memory. Fur does not look identical to Tlender yet.
 
 ### What's new in 0.58 and Mobile 0.37
 Large scenes: renders no longer come out black when textures exceed what the graphics card can read, the 256-image limit is gone, less video and system memory, and command-line real time compiles much faster. Textures that do not fit are reduced for rendering only, with a warning. Fur and hair are still turned into triangles.
