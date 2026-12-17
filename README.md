@@ -6,7 +6,7 @@
 Vulkan to be fast. It uses the same shortcuts, menus and concepts as Blender, so Blender users feel at home, and it
 opens and saves `.blend` files.
 
-**Current version: 0.59** (2026-12-17) · Windows 10/11 64-bit · English, Português, Español ·
+**Current version: 0.60** (2026-12-17) · Windows 10/11 64-bit · English, Português, Español ·
 [Tlender Mobile for Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## What you are downloading
@@ -38,6 +38,9 @@ and get test versions first (they end in `_b`). Everything that changed in each 
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) and in the program itself (*Help >
 Release Notes*).
 
+
+### What's new in 0.60
+Unreal export closer to Tlender: the World color and exposure travel in the package (SkyLight and camera exposure), animated material values and visibility become Level Sequence tracks, fur gets a per-region color map, and the eye no longer blows out with auto exposure. Fur and global illumination are still not identical.
 
 ### What's new in 0.59
 **Export to Unreal Engine** (*File > Export > Export to Unreal*): deform-only skeleton with animations and shape keys, baked materials, fur as Groom, a cinematic package with cameras and lights and a script that builds the Level Sequence, Game mode (root motion, sockets, collision, LODs), a scale from 0.01 to 100, animation-only export and the **Tlender Importer** plugin for Unreal 5.8. Rendering large scenes also uses much less system memory. Fur does not look identical to Tlender yet.

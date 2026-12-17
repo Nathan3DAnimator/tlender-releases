@@ -6,7 +6,7 @@
 para ser rápido. Usa los mismos atajos, menús y conceptos que Blender, así que quien ya usa Blender se siente en casa, y
 abre y guarda archivos `.blend`.
 
-**Versión actual: 0.59** (17/12/2026) · Windows 10/11 64 bits · Español, English, Português ·
+**Versión actual: 0.60** (17/12/2026) · Windows 10/11 64 bits · Español, English, Português ·
 [Tlender Mobile para Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## Qué estás descargando
@@ -38,6 +38,9 @@ recibes antes las versiones de prueba (terminan en `_b`). Todo lo que cambió en
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) y en el propio programa (*Ayuda > Notas
 de la versión*).
 
+
+### Novedades de la 0.60
+Exportar a Unreal más cerca de Tlender: el color del World y la exposición van en el paquete (SkyLight y exposición de la cámara), los valores de material y la visibilidad animados pasan a pistas del Level Sequence, el pelo gana un mapa de color por región y el ojo ya no se quema con exposición automática. El pelo y la iluminación global todavía no quedan idénticos.
 
 ### Novedades de la 0.59
 **Exportar a Unreal Engine** (*Archivo > Exportar > Exportar para Unreal*): esqueleto solo de deformación con animaciones y expresiones, materiales horneados, pelo como Groom, paquete de cinemática con cámaras y luces y un script que arma el Level Sequence, modo Juego (root motion, sockets, colisión, LODs), escala de 0,01 a 100, exportar solo la animación y el plugin **Tlender Importer** para Unreal 5.8. Renderizar escenas grandes también usa mucha menos memoria. El pelo todavía no queda idéntico al de Tlender.
