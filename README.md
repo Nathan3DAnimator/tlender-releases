@@ -6,7 +6,7 @@
 Vulkan to be fast. It uses the same shortcuts, menus and concepts as Blender, so Blender users feel at home, and it
 opens and saves `.blend` files.
 
-**Current version: 0.60** (2026-12-17) · Windows 10/11 64-bit · English, Português, Español ·
+**Current version: 0.61** (2026-12-19) · Windows 10/11 64-bit · English, Português, Español ·
 [Tlender Mobile for Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## What you are downloading
@@ -38,6 +38,9 @@ and get test versions first (they end in `_b`). Everything that changed in each 
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) and in the program itself (*Help >
 Release Notes*).
 
+
+### What's new in 0.61
+Rendering that no longer fails for lack of memory: the scene is estimated against the graphics card first and, if it does not fit, the render continues on the CPU with the same image. The acceleration structure is compacted (-69% on the BLAS in a 360k-triangle test, identical image), a new **Hybrid** device renders on GPU and CPU together (the CPU is dropped when it helps too little), and the rendered viewport steps down and back up by itself when memory runs short.
 
 ### What's new in 0.60
 Unreal export closer to Tlender: the World color and exposure travel in the package (SkyLight and camera exposure), animated material values and visibility become Level Sequence tracks, fur gets a per-region color map, and the eye no longer blows out with auto exposure. Fur and global illumination are still not identical.
