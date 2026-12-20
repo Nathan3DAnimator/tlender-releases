@@ -6,7 +6,7 @@
 ser rápido. Ele usa os mesmos atalhos, menus e conceitos do Blender, então quem já usa o Blender se sente em casa, e abre
 e salva arquivos `.blend`.
 
-**Versão atual: 0.61** (19/12/2026) · Windows 10/11 64 bits · Português, English, Español ·
+**Versão atual: 0.62** (19/12/2026) · Windows 10/11 64 bits · Português, English, Español ·
 [Tlender Mobile para Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## O que você está baixando
@@ -37,6 +37,9 @@ fecha o programa. Marcando *Usar a versão Beta do Tlender* nas Preferências vo
 terminam em `_b`). Tudo o que mudou em cada versão está nas [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases)
 e no próprio programa (*Ajuda > Notas da versão*).
 
+
+### Novidades da 0.62
+Kernels de render prontos no disco: um conjunto fixo de 58 kernels pré-compilados (`--precompile-kernels` e o painel Kernels prontos nas Preferências) para abrir uma cena e renderizar, ou trocar de motor, sem esperar a compilação. A exportação para Unreal agora faz o bake de materiais escolhidos em texturas PBR (BaseColor, ORM, Normal, Emissivo, Opacidade, Specular) por uma lista na janela, com córnea de vidro see-through, telinha de progresso com Cancelar, `--bake-materials` na linha de comando e materiais mestre `M_Tlender_Baked_*` no script da Unreal. Limites: refração e paralaxe da íris não entram no bake.
 
 ### Novidades da 0.61
 Render que não falha por falta de memória: a cena é estimada contra a placa de vídeo antes e, se não couber, o render segue na CPU com a mesma imagem. A estrutura de aceleração é compactada (-69% na BLAS num teste de 360 mil triângulos, imagem idêntica), o novo dispositivo **Híbrido** renderiza na GPU e na CPU juntas (a CPU é dispensada quando ajuda pouco) e a viewport renderizada desce e sobe de nível sozinha conforme a memória.
