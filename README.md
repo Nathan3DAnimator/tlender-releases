@@ -6,8 +6,8 @@
 Vulkan to be fast. It uses the same shortcuts, menus and concepts as Blender, so Blender users feel at home, and it
 opens and saves `.blend` files.
 
-**Current version: 0.62** (2026-12-19) · Windows 10/11 64-bit · English, Português, Español ·
-[Tlender Mobile for Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
+**Current version: 0.63** (2026-12-21) · Windows 10/11 64-bit · English, Português, Español ·
+[Tlender Mobile for Android (0.38)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## What you are downloading
 
@@ -38,6 +38,12 @@ and get test versions first (they end in `_b`). Everything that changed in each 
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) and in the program itself (*Help >
 Release Notes*).
 
+
+### What's new in 0.63
+- **Animation** — Temporary parenting can follow an animated hand or bone in another rig over a chosen frame range. You can bake the motion back into the control, and the animation outside the range is preserved. The temporary pivot can be moved independently of the scene cursor.
+- **Posing and curves** — More predictable selection of overlapping rig controls, fractional-frame Bézier handle edits, a pinned control in the Graph Editor, and feedback on where keys are saved.
+- **Auto Pose and motion capture** — More stable pose dragging, smoother foot contacts and roll, and automatic selection of the matching facial capture when retargeting.
+- **Fast Final Render** — A Render X preset with up to 64 adaptive samples, indirect-light caching and the Precise denoiser. Blocking GPU renders can start with a compatible kernel already on disk, and progressive previews transfer less GPU data.
 
 ### What's new in 0.62
 Render kernels ready on disk: a fixed set of 58 precompiled kernels (`--precompile-kernels` and a Ready kernels panel in Preferences) so you can open a scene and render, or switch engine, without waiting for compilation. Export to Unreal can now bake chosen materials into PBR textures (BaseColor, ORM, Normal, Emissive, Opacity, Specular) from a list in the export window, with a see-through glass cornea, a progress screen with Cancel, `--bake-materials` on the command line and `M_Tlender_Baked_*` masters in the Unreal script. Limits: iris refraction and parallax cannot be baked.

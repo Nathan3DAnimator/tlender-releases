@@ -6,8 +6,8 @@
 ser rápido. Ele usa os mesmos atalhos, menus e conceitos do Blender, então quem já usa o Blender se sente em casa, e abre
 e salva arquivos `.blend`.
 
-**Versão atual: 0.62** (19/12/2026) · Windows 10/11 64 bits · Português, English, Español ·
-[Tlender Mobile para Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
+**Versão atual: 0.63** (21/12/2026) · Windows 10/11 64 bits · Português, English, Español ·
+[Tlender Mobile para Android (0.38)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## O que você está baixando
 
@@ -37,6 +37,12 @@ fecha o programa. Marcando *Usar a versão Beta do Tlender* nas Preferências vo
 terminam em `_b`). Tudo o que mudou em cada versão está nas [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases)
 e no próprio programa (*Ajuda > Notas da versão*).
 
+
+### Novidades da 0.63
+- **Animação** — O parent temporário pode seguir uma mão animada ou um osso de outro rig no intervalo escolhido. O movimento pode ser assado de volta no controle e a animação fora do intervalo é preservada. O pivô temporário pode ser movido independentemente do cursor da cena.
+- **Poses e curvas** — Seleção mais previsível de controles sobrepostos, edição de alças Bézier em frações de quadro, controle fixado no Editor de Gráficos e indicação de onde as chaves são gravadas.
+- **Auto Pose e captura de movimento** — Pose por arrasto mais estável, contatos e rolagem dos pés mais suaves e seleção automática da captura facial correspondente no retarget.
+- **Render final rápido** — Preset do Render X com até 64 amostras adaptativas, cache de luz indireta e denoiser Preciso. Renders bloqueantes na GPU podem usar um kernel compatível já no disco, e a prévia progressiva transfere menos dados da GPU.
 
 ### Novidades da 0.62
 Kernels de render prontos no disco: um conjunto fixo de 58 kernels pré-compilados (`--precompile-kernels` e o painel Kernels prontos nas Preferências) para abrir uma cena e renderizar, ou trocar de motor, sem esperar a compilação. A exportação para Unreal agora faz o bake de materiais escolhidos em texturas PBR (BaseColor, ORM, Normal, Emissivo, Opacidade, Specular) por uma lista na janela, com córnea de vidro see-through, telinha de progresso com Cancelar, `--bake-materials` na linha de comando e materiais mestre `M_Tlender_Baked_*` no script da Unreal. Limites: refração e paralaxe da íris não entram no bake.

@@ -6,8 +6,8 @@
 para ser rápido. Usa los mismos atajos, menús y conceptos que Blender, así que quien ya usa Blender se siente en casa, y
 abre y guarda archivos `.blend`.
 
-**Versión actual: 0.62** (19/12/2026) · Windows 10/11 64 bits · Español, English, Português ·
-[Tlender Mobile para Android (0.37)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
+**Versión actual: 0.63** (21/12/2026) · Windows 10/11 64 bits · Español, English, Português ·
+[Tlender Mobile para Android (0.38)](https://github.com/NathanLourencoPeixoto/tlender-mobile-releases)
 
 ## Qué estás descargando
 
@@ -38,6 +38,12 @@ recibes antes las versiones de prueba (terminan en `_b`). Todo lo que cambió en
 [releases](https://github.com/NathanLourencoPeixoto/tlender-releases/releases) y en el propio programa (*Ayuda > Notas
 de la versión*).
 
+
+### Novedades de la 0.63
+- **Animación** — El parentesco temporal puede seguir una mano animada o un hueso de otro rig durante el intervalo elegido. El movimiento se puede hornear de vuelta al control y se conserva la animación fuera del intervalo. El pivote temporal se puede mover de forma independiente del cursor de la escena.
+- **Poses y curvas** — Selección más predecible de controles superpuestos, edición de asas Bézier en fracciones de fotograma, control fijado en el Editor de Gráficos e indicación de dónde se guardan las claves.
+- **Auto Pose y captura de movimiento** — Arrastre de poses más estable, contactos y rodadura de los pies más suaves y selección automática de la captura facial correspondiente durante el retarget.
+- **Render final rápido** — Ajuste preestablecido de Render X con hasta 64 muestras adaptativas, caché de luz indirecta y reductor de ruido Preciso. Los renders bloqueantes en la GPU pueden usar un kernel compatible que ya está en el disco, y la vista previa progresiva transfiere menos datos de la GPU.
 
 ### Novedades de la 0.62
 Kernels de render listos en disco: un conjunto fijo de 58 kernels precompilados (`--precompile-kernels` y el panel Kernels listos en Preferencias) para abrir una escena y renderizar, o cambiar de motor, sin esperar la compilación. La exportación a Unreal ahora hace el bake de materiales elegidos en texturas PBR (BaseColor, ORM, Normal, Emisivo, Opacidad, Specular) desde una lista en la ventana, con córnea de vidrio see-through, pantalla de progreso con Cancelar, `--bake-materials` en la línea de comandos y materiales maestros `M_Tlender_Baked_*` en el script de Unreal. Límites: la refracción y el paralaje del iris no entran en el bake.
